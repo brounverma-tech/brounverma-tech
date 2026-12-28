@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="98" viewBox="0 0 1200 98" role="img" aria-label="14 public repositories: 6 security tools, 4 bilingual books, 2 C programs, 1 web app, 1 profile."><title>14 public repositories: 6 security tools, 4 bilingual books, 2 C programs, 1 web app, 1 profile.</title><defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#111c19"/><stop offset="100%" stop-color="#0b1211"/></linearGradient><linearGradient id="cardEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#355248" stop-opacity="0.9"/><stop offset="40%" stop-color="#1e302a" stop-opacity="0.9"/><stop offset="100%" stop-color="#14211d" stop-opacity="1"/></linearGradient><linearGradient id="surfaceGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b1412"/><stop offset="100%" stop-color="#060a09"/></linearGradient></defs><style>
+  .sans{font-family:Arial,'Liberation Sans',sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .pulse{animation:pulse 3.2s ease-in-out infinite}
+  .blink{animation:blink 1.3s steps(2,end) infinite}
+  .trace{animation:trace 8s linear infinite}
+  .scan{animation:scan 4.5s ease-in-out infinite}
+  .float{transform-box:fill-box;transform-origin:center;animation:float 5.5s ease-in-out infinite}
+  .radar{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  .bar1{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s ease-in-out infinite}
+  .bar2{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .35s ease-in-out infinite}
+  .bar3{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .7s ease-in-out infinite}
+  .bar4{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.05s ease-in-out infinite}
+  .bar5{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes trace{to{stroke-dashoffset:-220}}
+  @keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(190px)}}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-8px) rotate(10deg)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes barP{0%,100%{transform:scaleY(1);opacity:1}50%{transform:scaleY(.62);opacity:.72}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1200" height="98" fill="#070c0b"/><rect x="26" y="4" width="1148" height="86" rx="14" fill="url(#card)" stroke="#1e302a" stroke-width="1.2"/><text class="mono" x="51" y="29" fill="#6c8079" font-size="11" letter-spacing="1.2">PUBLIC REPOSITORY BREAKDOWN  ·  GITHUB.COM/BROUNVERMA-TECH</text><text class="mono" x="1148" y="29" fill="#a2ff78" font-size="11.5" text-anchor="end">14 PUBLIC REPOS</text><rect x="51" y="42" width="466" height="10" rx="5" fill="#a2ff78"/><rect x="521" y="42" width="309" height="10" rx="5" fill="#ffbe6b"/><rect x="834" y="42" width="152" height="10" rx="5" fill="#c8a2ff"/><rect x="990" y="42" width="74" height="10" rx="5" fill="#7ab3ff"/><rect x="1068" y="42" width="74" height="10" rx="5" fill="#9eb0a9"/><circle cx="56" cy="70" r="4" fill="#a2ff78"/><text class="mono" x="67" y="74" fill="#9eb0a9" font-size="11.5">6 Security Tools</text><circle cx="215" cy="70" r="4" fill="#ffbe6b"/><text class="mono" x="226" y="74" fill="#9eb0a9" font-size="11.5">4 Bilingual Books</text><circle cx="382" cy="70" r="4" fill="#c8a2ff"/><text class="mono" x="393" y="74" fill="#9eb0a9" font-size="11.5">2 C Programs</text><circle cx="511" cy="70" r="4" fill="#7ab3ff"/><text class="mono" x="522" y="74" fill="#9eb0a9" font-size="11.5">1 Web App</text><circle cx="617" cy="70" r="4" fill="#9eb0a9"/><text class="mono" x="628" y="74" fill="#9eb0a9" font-size="11.5">1 Profile</text></svg>
