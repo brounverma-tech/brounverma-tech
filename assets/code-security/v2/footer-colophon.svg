@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-label="Broun Verma — Code x Security footer."><title>Broun Verma — Code x Security footer.</title><defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#111c19"/><stop offset="100%" stop-color="#0b1211"/></linearGradient><linearGradient id="cardEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#355248" stop-opacity="0.9"/><stop offset="40%" stop-color="#1e302a" stop-opacity="0.9"/><stop offset="100%" stop-color="#14211d" stop-opacity="1"/></linearGradient><linearGradient id="surfaceGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b1412"/><stop offset="100%" stop-color="#060a09"/></linearGradient></defs><style>
+  .sans{font-family:Arial,'Liberation Sans',sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .pulse{animation:pulse 3.2s ease-in-out infinite}
+  .blink{animation:blink 1.3s steps(2,end) infinite}
+  .trace{animation:trace 8s linear infinite}
+  .scan{animation:scan 4.5s ease-in-out infinite}
+  .float{transform-box:fill-box;transform-origin:center;animation:float 5.5s ease-in-out infinite}
+  .radar{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  .bar1{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s ease-in-out infinite}
+  .bar2{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .35s ease-in-out infinite}
+  .bar3{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .7s ease-in-out infinite}
+  .bar4{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.05s ease-in-out infinite}
+  .bar5{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes trace{to{stroke-dashoffset:-220}}
+  @keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(190px)}}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-8px) rotate(10deg)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes barP{0%,100%{transform:scaleY(1);opacity:1}50%{transform:scaleY(.62);opacity:.72}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1200" height="88" fill="#070c0b"/><line x1="26" y1="16" x2="1174" y2="16" stroke="#1e302a" stroke-width="1"/><circle class="pulse" cx="38" cy="44" r="3.5" fill="#a2ff78"/><text class="mono" x="52" y="48" fill="#9eb0a9" font-size="11.5" letter-spacing="1.3">BROUN VERMA  ·  CODE × SECURITY</text><text class="mono" x="600" y="48" fill="#6c8079" font-size="11" text-anchor="middle" letter-spacing="1.1">LAKHIMPUR KHERI, INDIA</text><text class="mono" x="1170" y="48" fill="#6c8079" font-size="11" text-anchor="end" letter-spacing="1.1">BUILD · SECURE · SHARE</text><rect x="26" y="70" width="1148" height="3" rx="1.5" fill="#13221d"/><rect x="26" y="70" width="490" height="3" rx="1.5" fill="#a2ff78" opacity="0.82"/><rect x="522" y="70" width="240" height="3" rx="1.5" fill="#7ab3ff" opacity="0.78"/><rect x="768" y="70" width="150" height="3" rx="1.5" fill="#c8a2ff" opacity="0.75"/><rect x="924" y="70" width="250" height="3" rx="1.5" fill="#ffbe6b" opacity="0.72"/></svg>

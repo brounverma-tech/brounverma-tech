@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="198" viewBox="0 0 1200 198" role="img" aria-label="Beyond the code — recruitment people skills paired with technical curiosity."><title>Beyond the code — recruitment people skills paired with technical curiosity.</title><defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#111c19"/><stop offset="100%" stop-color="#0b1211"/></linearGradient><linearGradient id="cardEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#355248" stop-opacity="0.9"/><stop offset="40%" stop-color="#1e302a" stop-opacity="0.9"/><stop offset="100%" stop-color="#14211d" stop-opacity="1"/></linearGradient><linearGradient id="surfaceGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b1412"/><stop offset="100%" stop-color="#060a09"/></linearGradient><radialGradient id="g_bc" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#a2ff78" stop-opacity="0.09"/><stop offset="100%" stop-color="#a2ff78" stop-opacity="0"/></radialGradient></defs><style>
+  .sans{font-family:Arial,'Liberation Sans',sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .pulse{animation:pulse 3.2s ease-in-out infinite}
+  .blink{animation:blink 1.3s steps(2,end) infinite}
+  .trace{animation:trace 8s linear infinite}
+  .scan{animation:scan 4.5s ease-in-out infinite}
+  .float{transform-box:fill-box;transform-origin:center;animation:float 5.5s ease-in-out infinite}
+  .radar{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  .bar1{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s ease-in-out infinite}
+  .bar2{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .35s ease-in-out infinite}
+  .bar3{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .7s ease-in-out infinite}
+  .bar4{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.05s ease-in-out infinite}
+  .bar5{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes trace{to{stroke-dashoffset:-220}}
+  @keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(190px)}}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-8px) rotate(10deg)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes barP{0%,100%{transform:scaleY(1);opacity:1}50%{transform:scaleY(.62);opacity:.72}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1200" height="198" fill="#070c0b"/><clipPath id="cl_g_bc"><rect x="26" y="12" width="1148" height="174" rx="18"/></clipPath><rect x="26" y="12" width="1148" height="174" rx="18" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.2"/><g clip-path="url(#cl_g_bc)"><ellipse cx="1134" cy="2" rx="746" ry="113" fill="url(#g_bc)"/></g><line x1="44" y1="12.8" x2="136" y2="12.8" stroke="#a2ff78" stroke-width="2" stroke-linecap="round" opacity="0.9"/><text class="mono" x="58" y="50" fill="#a2ff78" font-size="12" letter-spacing="1.6">06 / BEYOND THE CODE</text><text class="sans" x="58" y="96" fill="#f2f5ef" font-size="34" font-weight="700">People skills. Technical curiosity.</text><text class="sans" x="58" y="132" fill="#9eb0a9" font-size="17">Recruitment sharpened communication, coordination, and working with people.</text><text class="sans" x="58" y="158" fill="#9eb0a9" font-size="17">My BCA journey pairs those human strengths with security-first engineering.</text><rect x="936" y="46" width="208" height="30" rx="8" fill="#09100f" stroke="#1e302a"/><text class="mono" x="1040" y="65" fill="#a2ff78" font-size="11" text-anchor="middle" letter-spacing="0.8">COMMUNICATION</text><rect x="936" y="86" width="208" height="30" rx="8" fill="#09100f" stroke="#1e302a"/><text class="mono" x="1040" y="105" fill="#7ab3ff" font-size="11" text-anchor="middle" letter-spacing="0.8">COORDINATION</text><rect x="936" y="126" width="208" height="30" rx="8" fill="#09100f" stroke="#1e302a"/><text class="mono" x="1040" y="145" fill="#ffbe6b" font-size="11" text-anchor="middle" letter-spacing="0.8">CONTINUOUS LEARNING</text></svg>

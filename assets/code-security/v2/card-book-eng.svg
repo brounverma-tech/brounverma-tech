@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="156" viewBox="0 0 600 156" role="img" aria-label="Functional English I — bilingual BCA book."><title>Functional English I — bilingual BCA book.</title><defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#111c19"/><stop offset="100%" stop-color="#0b1211"/></linearGradient><linearGradient id="cardEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#355248" stop-opacity="0.9"/><stop offset="40%" stop-color="#1e302a" stop-opacity="0.9"/><stop offset="100%" stop-color="#14211d" stop-opacity="1"/></linearGradient><linearGradient id="surfaceGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b1412"/><stop offset="100%" stop-color="#060a09"/></linearGradient><radialGradient id="gb3" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffbe6b" stop-opacity="0.09"/><stop offset="100%" stop-color="#ffbe6b" stop-opacity="0"/></radialGradient></defs><style>
+  .sans{font-family:Arial,'Liberation Sans',sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .pulse{animation:pulse 3.2s ease-in-out infinite}
+  .blink{animation:blink 1.3s steps(2,end) infinite}
+  .trace{animation:trace 8s linear infinite}
+  .scan{animation:scan 4.5s ease-in-out infinite}
+  .float{transform-box:fill-box;transform-origin:center;animation:float 5.5s ease-in-out infinite}
+  .radar{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  .bar1{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s ease-in-out infinite}
+  .bar2{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .35s ease-in-out infinite}
+  .bar3{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s .7s ease-in-out infinite}
+  .bar4{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.05s ease-in-out infinite}
+  .bar5{transform-box:fill-box;transform-origin:bottom;animation:barP 2.8s 1.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes trace{to{stroke-dashoffset:-220}}
+  @keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(190px)}}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-8px) rotate(10deg)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes barP{0%,100%{transform:scaleY(1);opacity:1}50%{transform:scaleY(.62);opacity:.72}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="600" height="156" fill="#070c0b"/><clipPath id="cl_gb3"><rect x="8" y="8" width="566" height="138" rx="14"/></clipPath><rect x="8" y="8" width="566" height="138" rx="14" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.2"/><g clip-path="url(#cl_gb3)"><ellipse cx="534" cy="-2" rx="367" ry="89" fill="url(#gb3)"/></g><rect x="20" y="22" width="12" height="110" rx="4" fill="#241a0d" stroke="#573f21" stroke-width="1"/><rect x="23" y="30" width="6" height="24" rx="2" fill="#ffbe6b" opacity="0.9"/><text class="mono" x="48" y="42" fill="#ffbe6b" font-size="11.5" letter-spacing="1.2">VOL 04  ·  BCA OPEN BOOK</text><rect x="525" y="27" width="30" height="30" rx="9" fill="#241a0d" stroke="#573f21" stroke-width="1"/><text class="sans" x="540" y="48" fill="#ffbe6b" font-size="15" font-weight="600" text-anchor="middle">↗</text><text class="sans" x="48" y="75" fill="#f2f5ef" font-size="22" font-weight="700">Functional English I</text><text class="sans" x="48" y="97" fill="#9eb0a9" font-size="13.5">Grammar, writing, MCQs &amp; viva preparation</text><rect x="48" y="107" width="107" height="22" rx="6" fill="#241a0d" stroke="#573f21" stroke-width="1"/><text class="mono" x="101.5" y="121.7" fill="#ffbe6b" font-size="10.5" text-anchor="middle" letter-spacing="0.4">EN + HINGLISH</text><text class="mono" x="550" y="122" fill="#ffbe6b" font-size="11" text-anchor="end">READ NOTES ↗</text></svg>
